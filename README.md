@@ -11,7 +11,7 @@ Fly above a shrine as a storm owl, freeze a rival mid-chase as a frost wolf, or 
 | macOS, Apple silicon or Intel | [Mac ZIP](https://github.com/Joshandrews43/Wildvow/releases/download/v0.2.3/Wildvow-0.2.3-macOS.zip) | Unzip, move Wildvow.app to Applications and open it. |
 | Windows x64 | [Windows ZIP](https://github.com/Joshandrews43/Wildvow/releases/download/v0.2.3/Wildvow-0.2.3-Windows.zip) | Extract all files together. Keep Wildvow.pck beside Wildvow.exe and launch the EXE. |
 
-These are early builds. The Mac app has a local signature and lacks Apple notarization. The Windows build is unsigned and awaits testing on a Windows PC. Your OS may warn or block launch. Choose the ZIP for your platform. GitHub’s “Source code” links contain this download guide and artwork.
+These are early builds. The Mac app has a local signature and lacks Apple notarization. The unsigned Windows build passed a headless [startup check](https://github.com/Joshandrews43/Wildvow/actions/runs/51198729451) on Windows Server 2022. Windows graphics and controls still need a playtest. Your OS may warn or block launch. Choose the ZIP for your platform. GitHub’s “Source code” links contain this download guide and artwork.
 
 ## Try a duel
 
