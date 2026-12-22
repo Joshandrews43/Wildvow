@@ -1,10 +1,10 @@
-# Wildvow • The Sundered Crown 0.2.3
+# Wildvow • The Sundered Crown 0.2.4
 
 A first-person spell dueling game for keyboard and mouse. Pick an animal order, equip six spells and fight over the shrines of Vesper Isle or the ruins of Gloamreach. Supports one player offline and up to four players on a private local network.
 
 ## First session
 
-On Mac, unzip the [Mac download](https://github.com/Joshandrews43/Wildvow/releases/latest), move **Wildvow.app** to Applications and open it. On Windows, extract the entire ZIP to a folder, keep Wildvow.pck beside Wildvow.exe and run **Wildvow.exe**. Choose the platform ZIP on the release page. The Mac app is signed locally and has no Apple notarization. The unsigned Windows build passed a headless [startup check](https://github.com/Joshandrews43/Wildvow/actions/runs/51198729451) on Windows Server 2022. Windows graphics and controls still need a playtest.
+On Mac, unzip the [Mac download](https://github.com/Joshandrews43/Wildvow/releases/latest), move **Wildvow.app** to Applications and open it. On Windows, extract the entire ZIP to a folder, keep Wildvow.pck beside Wildvow.exe and run **Wildvow.exe**. Choose the platform ZIP on the release page. The Mac app is signed locally and has no Apple notarization. The Windows build is unsigned. Windows graphics and controls still need a playtest.
 
 - **Start with Solo play → Practice range.** Aim at **Still** and hold left click, then try the same spell against **Ward** while the shield faces you. New players with control hints on can follow the two prompts and see how much damage got through. Lead the moving target next. Press **R** for the alternate six spells and **T** to switch animal. Hold **Tab** to read the spells. **F** resets the targets, your position, cooldowns and damage counter. You can try all 48 spells here without changing your loadout or earning XP.
 - **For a first challenge**, choose Order trials → Fox → First Ember. Sprint to a diamond, stand alone inside the ring until the bar fills, then move to the next shrine. Left-click repeatedly or hold to fire. Use Q to get away before your ward breaks.
@@ -69,9 +69,9 @@ Open **Regalia** to preview and equip armor and matching staff designs. Moonstee
 
 ## Private multiplayer
 
-Check that the Multiplayer page shows **v0.2.3** on every machine. Use matching builds so movement, recovery and inputs follow the same rules. Each player chooses an order, armor and spells locally. On the same network one player opens a lobby. Others choose Multiplayer → Join game → Enter address, type the host’s displayed IPv4 address, then select Connect. The host sees the number of players and bots before starting. A host alone must confirm a solo or bot start. Starting closes the room to new players until you reopen it. AI fills up to the minimum total set by the host. Use a minimum of 2 for a human duel or 4 to fill all seats. A leaving guest is replaced by AI until the next round. The host can start a rematch from the results screen. When the host leaves the session ends.
+Check that the Multiplayer page shows **v0.2.4** on every machine. Use matching builds so movement, recovery and inputs follow the same rules. Each player chooses an order, armor and spells locally. On the same network one player opens a lobby. Others choose Multiplayer → Join game → Enter address, type the host’s displayed IPv4 address, then select Connect. The host sees the number of players and bots before starting. A host alone must confirm a solo or bot start. Starting closes the room to new players until you reopen it. AI fills up to the minimum total set by the host. Use a minimum of 2 for a human duel or 4 to fill all seats. A leaving guest is replaced by AI until the next round. The host can start a rematch from the results screen. When the host leaves the session ends.
 
-The game uses direct ENet over UDP port 27741. Allow access to your private network if prompted. If the lobby shows a loopback address, check that the host has a local connection and use the host’s address on the shared network. This version has no public discovery service, accounts, voice input, dedicated server or matchmaking.
+The game uses direct ENet over UDP port 27741. Allow access to your private network if prompted. If the lobby shows a loopback address, check that the host has a local connection and use the host’s address on the shared network. This version has no public discovery service, voice input, dedicated server or matchmaking.
 
 ### Keeping duels responsive
 
@@ -89,9 +89,30 @@ If you played a version older than 0.2.3, download the [current platform ZIP](ht
 
 After the game verifies the ZIP, select **Open folder**. The game normally saves to a Wildvow folder inside Downloads. Close the game and unzip the new version. On Mac, move the app into Applications. On Windows, extract the whole ZIP into a fresh folder. Launch the new copy and check the version in Multiplayer. Wait until everyone has the same version before starting a match. The update signature verifies the download within Wildvow. Your operating system may still warn or block launch.
 
-## Your save
+## Save your characters in the cloud
 
-One profile is stored locally per operating system user. Close the game before making a manual copy of the save and its sibling file `wildvow.cfg.bak`. The game writes and checks a temporary file before replacing the save. If a primary file is missing or incomplete, the game looks for the backup. A warning tells you about a recovery or a failed save. If both files are unreadable, the game preserves them and runs without saving. Running two copies can cause a save conflict. Restart to load the other window’s changes.
+1. On the computer with your progress, select **Cloud saves → Create cloud save**. This makes a copy of your guest progress. Your original guest save stays on the computer.
+2. **Save the 32-character private code in a password manager.** It appears once. Anyone who has it can play, replace your progress or delete the cloud save. There is no email reset. Avoid sharing the code in a screenshot or a stream. If you use Copy code, remember it will be on the clipboard.
+3. On a personal computer you can select **Remember me** to keep a sign-in session on this device. Leave it off on a shared computer. Choose **I saved my code**. Wait for the game to confirm sync.
+4. On another installation, select **Cloud saves → Sign in**. Paste or type your code. To move between computers, check **Sync now** before leaving the first one, then sign in or sync on the second.
+
+![Example of synchronized progress for the four animal orders](cloud.jpg)
+
+### What comes back
+
+All four orders share one cloud profile. It includes mastery XP, spell unlocks and equipped spells, battle records, trial clears, Crown progress and checkpoint, regalia, explored sites and contract progress. Controls, sound, graphics and your selected animal stay local. Select your preferred animal in Solo play or Multiplayer. A live match and unbanked relics end when you leave.
+
+Guest play works offline. A remembered profile can also keep playing offline after a successful sign-in. Progress saves locally first and retries when the connection returns. Signing out returns you to the guest profile. If two devices both advanced, compare the four mastery levels, XP, victories and trials and choose which version to keep. The choice replaces the other version. Progress from different timelines cannot be added together. A local copy of the previous profile is preserved when restoring over it.
+
+### Privacy and account removal
+
+Wildvow sends progress to the Wildvow save service on Cloudflare when you create or sign into a cloud profile. It uses a random account ID and stores progress, revision information, timestamps, and hashes of the private code and session credentials. The service uses the connection address for request limits. It does not ask for your name, email or voice. Remember me stores a session credential in the game's local data folder. Keep that folder private. Sessions expire after 60 days.
+
+To delete the cloud record and its sessions, select **Cloud saves → Delete cloud save**, enter your private code and confirm. Local files and backup copies remain on the computer. Sign out before leaving a shared device. Losing the private code and all signed-in devices prevents recovery. For a fresh device, always sign in with your existing code before starting a new cloud save.
+
+## Your local files
+
+The guest profile and each signed-in character profile use separate files. The paths below identify the guest save. Cloud copies use a separate file named wildvow- followed by the account ID. The .sync file records the last synchronized revision. Files ending in .before-cloud preserve earlier progress before a restore. To back up characters, copy the profile files privately. Leave wildvow-device.json on the original machine. Close the game before making a manual copy of the save and its sibling file `wildvow.cfg.bak`. The game writes and checks a temporary file before replacing the save. If a primary file is missing or incomplete, the game looks for the backup. A warning tells you about a recovery or a failed save. If both files are unreadable, the game preserves them and runs without saving. Running two copies can cause a save conflict. Restart to load the other window’s changes.
 
 - macOS — `~/Library/Application Support/Godot/app_userdata/Wildvow/wildvow.cfg`
 - Windows — `%APPDATA%/Godot/app_userdata/Wildvow/wildvow.cfg`
