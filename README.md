@@ -15,10 +15,10 @@ These are early builds. The Mac app has a local signature and lacks Apple notari
 
 ## Try a duel
 
-1. **Solo play → Practice range** lets you try all 48 spells. Press **T** to change animal, **R** to switch kits and **Tab** to read your spells.
+1. **Solo play → Practice range** lets you try all 48 spells. Try hitting Still, then aim for Ward’s shield. Compare how much damage goes through. Press **T** to change animal, **R** to switch kits and **Tab** to read your spells.
 2. Move with **WASD**. Select a spell with **1–4** or the wheel and hold **left click** to cast. Hold **right click** to ward an incoming hit from the front. **E** casts your signature and **Q** moves you out of danger.
 3. For a first solo match, pick **Order trials → Fox → First Ember**. Stand alone in a shrine ring to capture it. For a longer challenge, try a six-battle Crown run or explore the island in Free roam. Mastery unlocks six more spells per animal.
-4. For a duel, use the same build and private network. One player selects **Multiplayer → Host game → The Hunt**, sets the minimum to **2** and opens the lobby. Others choose **Join game → Enter address**, enter the host’s displayed local IPv4 address and connect. The host starts once everyone appears. Up to four people can play. There is no public matchmaking.
+4. For a duel, use the same build and private network. One player selects **Multiplayer → Host game → The Hunt**, sets the minimum to **2** and opens the lobby. Others choose **Join game → Enter address**, enter the host’s displayed local IPv4 address and connect. The host waits for **2 players · 0 bots**, then selects **Start duel**. Up to four people can play. There is no public matchmaking.
 
 ![Cinderfox aiming at practice targets under an eclipse](practice.jpg)
 

@@ -6,10 +6,10 @@ A first-person spell dueling game for keyboard and mouse. Pick an animal order, 
 
 On Mac, unzip the [Mac download](https://github.com/Joshandrews43/Wildvow/releases/latest), move **Wildvow.app** to Applications and open it. On Windows, extract the entire ZIP to a folder, keep Wildvow.pck beside Wildvow.exe and run **Wildvow.exe**. Choose the platform ZIP on the release page. The Mac app is signed locally and has no Apple notarization. The Windows package is unsigned and untested on Windows.
 
-- **Start with Solo play → Practice range.** Cast at the stationary target, lead the moving one and watch the ward reduce your damage. Press **R** for the alternate six spells and **T** to switch animal. Hold **Tab** to read the spells. **F** resets the targets, your position, cooldowns and damage counter. You can try all 48 spells here without changing your loadout or earning XP.
+- **Start with Solo play → Practice range.** Aim at **Still** and hold left click, then try the same spell against **Ward** while the shield faces you. New players with control hints on can follow the two prompts and see how much damage got through. Lead the moving target next. Press **R** for the alternate six spells and **T** to switch animal. Hold **Tab** to read the spells. **F** resets the targets, your position, cooldowns and damage counter. You can try all 48 spells here without changing your loadout or earning XP.
 - **For a first challenge**, choose Order trials → Fox → First Ember. Sprint to a diamond, stand alone inside the ring until the bar fills, then move to the next shrine. Left-click repeatedly or hold to fire. Use Q to get away before your ward breaks.
 - **For a quiet start**, choose Solo play → Free roam. Set Rivals to Travel alone, select Moonrise and choose Explore. Hold M for a map. Walk into a gold relic and return to the central vault. Remain within the ring for 1.5 seconds.
-- **For a private duel**, open Multiplayer → Host game. Choose The Hunt and set Minimum players to 2. Choose Open lobby, then wait for your friend to join before starting.
+- **For a private duel**, open Multiplayer → Host game. Choose The Hunt and set Minimum players to 2. Choose Open lobby and wait for your friend. When the count shows **2 players · 0 bots**, choose **Start duel**.
 
 ## Controls
 
@@ -69,7 +69,7 @@ Open **Regalia** to preview and equip armor and matching staff designs. Moonstee
 
 ## Private multiplayer
 
-Check that the Multiplayer page shows **v0.2.3** on every machine. Use matching builds so movement, recovery and inputs follow the same rules. Each player chooses an order, armor and spells locally. On the same network one player opens a lobby. Others choose Multiplayer → Join game → Enter address, type the host’s displayed IPv4 address, then select Connect. The host starts once everyone appears. AI fills up to the minimum total set by the host. Use a minimum of 2 for a human duel or 4 to fill all seats. A leaving guest is replaced by AI until the next round. The host can start a rematch from the results screen. When the host leaves the session ends.
+Check that the Multiplayer page shows **v0.2.3** on every machine. Use matching builds so movement, recovery and inputs follow the same rules. Each player chooses an order, armor and spells locally. On the same network one player opens a lobby. Others choose Multiplayer → Join game → Enter address, type the host’s displayed IPv4 address, then select Connect. The host sees the number of players and bots before starting. A host alone must confirm a solo or bot start. Starting closes the room to new players until you reopen it. AI fills up to the minimum total set by the host. Use a minimum of 2 for a human duel or 4 to fill all seats. A leaving guest is replaced by AI until the next round. The host can start a rematch from the results screen. When the host leaves the session ends.
 
 The game uses direct ENet over UDP port 27741. Allow access to your private network if prompted. If the lobby shows a loopback address, check that the host has a local connection and use the host’s address on the shared network. This version has no public discovery service, accounts, voice input, dedicated server or matchmaking.
 
