@@ -1,0 +1,42 @@
+name: Check Windows download
+on:
+  workflow_dispatch:
+    inputs:
+      version:
+        description: Published numeric version, without the v
+        required: true
+        type: string
+      digest:
+        description: Expected SHA-256 from the signed release
+        required: true
+        type: string
+permissions: {}
+jobs:
+  start:
+    runs-on: windows-2022
+    timeout-minutes: 6
+    steps:
+      - name: Verify the public archive and load the main scene
+        shell: pwsh
+        env:
+          RELEASE_VERSION: ${{ inputs.version }}
+          ARCHIVE_HASH: ${{ inputs.digest }}
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $version = $env:RELEASE_VERSION
+          if ($version -notmatch '\A[0-9]+\.[0-9]+\.[0-9]+\z') { throw 'Invalid version' }
+          if ($env:ARCHIVE_HASH -notmatch '\A[0-9a-f]{64}\z') { throw 'Invalid digest' }
+          $url = "https://github.com/Joshandrews43/Wildvow/releases/download/v$version/Wildvow-$version-Windows.zip"
+          Invoke-WebRequest -Uri $url -OutFile game.zip -MaximumRetryCount 3
+          if ((Get-FileHash game.zip -Algorithm SHA256).Hash -ne $env:ARCHIVE_HASH) { throw 'Wrong archive hash' }
+          Expand-Archive game.zip -DestinationPath game
+          Set-Location game
+          if (!(Test-Path Wildvow.pck)) { throw 'Missing game data' }
+          $params = '--headless --verbose --log-file boot.log --quit-after 90 -- --verify'
+          $game = Start-Process -FilePath .\Wildvow.exe -ArgumentList $params -PassThru
+          if (!$game.WaitForExit(90000)) { $game.Kill($true); throw 'Startup timed out' }
+          if ($game.ExitCode -ne 0) { throw "Program exited with $($game.ExitCode)" }
+          $log = Get-Content boot.log -Raw
+          if ($log -match 'ERROR:|WARNING:|SCRIPT ERROR') { throw 'Engine diagnostics during startup' }
+          if ($log -notmatch 'Completed load for: .res://main\.tscn') { throw 'Main scene did not load' }
+          Write-Output "Verified Wildvow $version on Windows x64. The executable loaded its main scene and exited normally in headless mode."
