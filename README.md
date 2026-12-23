@@ -17,7 +17,7 @@ Wildvow now opens centered and sized to the available desktop. Use F11 for fulls
 
 ## Bring your characters to another computer
 
-1. New players can choose **Cloud saves → Create account**. Use an email and password, follow the verification link and choose **I verified my email** in the game.
+1. New players can choose **Cloud saves → Create account**. Use an email and password. Follow the email link, select **Complete verification** in the browser, then choose **I verified my email** in the game.
 2. If you already have a code, **sign in with your old save code first**. Choose **Link an email address** to keep those characters. The code stops working once you link it.
 3. Choose **Sync now** before changing computers. **Sign in** restores all four orders, spells, equipment, rewards and your Crown checkpoint. **Forgot password?** sends a reset link.
 
