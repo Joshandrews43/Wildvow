@@ -6,20 +6,22 @@ Fly above a shrine as a storm owl, freeze a rival mid-chase as a frost wolf, or 
 
 **[Get the latest playtest](https://github.com/Joshandrews43/Wildvow/releases/latest)** · Keyboard and mouse · Solo offline or 2–4 players on a private LAN
 
-| Platform | Download 0.2.4 | How to start |
+| Platform | Download 0.2.5 | How to start |
 | --- | --- | --- |
-| macOS, Apple silicon or Intel | [Mac ZIP](https://github.com/Joshandrews43/Wildvow/releases/download/v0.2.4/Wildvow-0.2.4-macOS.zip) | Unzip, move Wildvow.app to Applications and open it. |
-| Windows x64 | [Windows ZIP](https://github.com/Joshandrews43/Wildvow/releases/download/v0.2.4/Wildvow-0.2.4-Windows.zip) | Extract all files together. Keep Wildvow.pck beside Wildvow.exe and launch the EXE. |
+| macOS, Apple silicon or Intel | [Mac ZIP](https://github.com/Joshandrews43/Wildvow/releases/download/v0.2.5/Wildvow-0.2.5-macOS.zip) | Unzip, move Wildvow.app to Applications and open it. |
+| Windows x64 | [Windows ZIP](https://github.com/Joshandrews43/Wildvow/releases/download/v0.2.5/Wildvow-0.2.5-Windows.zip) | Extract all files together. Keep Wildvow.pck beside Wildvow.exe and launch the EXE. |
 
 These are early builds. The Mac app has a local signature and lacks Apple notarization. The Windows build is unsigned. Windows graphics and controls still need a playtest. Your OS may warn or block launch. Choose the ZIP for your platform. GitHub’s “Source code” links contain this download guide and artwork.
 
+Wildvow now opens centered and sized to the available desktop. Use F11 for fullscreen. If macOS can’t verify the developer, check that your copy is the official release. Only if you trust it, follow [Apple’s instructions for opening a specific app](https://support.apple.com/en-us/102445) in System Settings → Privacy & Security. Leave your system protections enabled.
+
 ## Bring your characters to another computer
 
-1. Choose **Cloud saves → Create cloud save** on the computer with your progress.
-2. Save your private code somewhere safe, then choose **I saved my code**. You can enable **Remember me** on a personal computer.
-3. Choose **Cloud saves → Sign in** on another computer and enter that same code. All four animal orders, loadouts, rewards and your Crown checkpoint travel together.
+1. New players can choose **Cloud saves → Create account**. Use an email and password, follow the verification link and choose **I verified my email** in the game.
+2. If you already have a code, **sign in with your old save code first**. Choose **Link an email address** to keep those characters. The code stops working once you link it.
+3. Choose **Sync now** before changing computers. **Sign in** restores all four orders, spells, equipment, rewards and your Crown checkpoint. **Forgot password?** sends a reset link.
 
-**Keep your code private.** Anyone with it can access or delete your progress. There is no email recovery. [How to sync, resolve conflicts or delete your cloud save](PLAYER.md#save-your-characters-in-the-cloud)
+[Cloud saves, recovery, conflicts and account removal](PLAYER.md#save-your-characters-in-the-cloud)
 
 ## Try a duel
 
